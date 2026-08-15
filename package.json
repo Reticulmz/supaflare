@@ -8,8 +8,8 @@
     "./worker"
   ],
   "devDependencies": {
-    "lerna": "^5.1.6",
-    "patch-package": "^6.4.7",
+    "lerna": "^10.0.0",
+    "patch-package": "^8.0.1",
     "postinstall-postinstall": "^2.1.0"
   },
   "scripts": {
